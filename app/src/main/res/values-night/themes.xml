@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Fond de fenêtre sombre au démarrage, avant l'affichage de Compose. -->
+    <style name="Theme.Devoirjetpack" parent="android:Theme.Material.NoActionBar" />
+</resources>
